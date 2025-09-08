@@ -1,0 +1,27 @@
+# Initialisation des compteurs
+longueur = 0
+mots = 1
+voyelles = 0
+
+# Liste des voyelles
+liste_voyelles = "aeiouyAEIOUY"
+
+# Lire la phrase (on suppose qu'elle se termine par un point)
+phrase = input("Entrez une phrase se terminant par un point : ")
+
+# Parcours caractère par caractère
+for c in phrase:
+    longueur += 1
+
+    if c == ' ':
+        mots += 1
+    if c in liste_voyelles:
+        voyelles += 1
+
+    if c == '.':
+        break  # Arrêter à la première occurrence du point
+
+# Affichage des résultats
+print("Longueur de la phrase :", longueur)
+print("Nombre de mots :", mots)
+print("Nombre de voyelles :", voyelles)
